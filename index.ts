@@ -11,6 +11,14 @@ import FollowsRoutes from "./follows/routes";
 import CommunityBooksRoutes from "./communityBooks/routes";
 import mongoose from "mongoose";
 
+try {
+  const response = await fetch("https://openlibrary.org/search.json?q=fiction&limit=1");
+
+  console.log("Open Library test status:", response.status);
+} catch (error) {
+  console.error("Open Library test failed:", error);
+}
+
 const CONNECTION_STRING =
   process.env.DATABASE_CONNECTION_STRING ||
   "mongodb://127.0.0.1:27017/bookshelf";
