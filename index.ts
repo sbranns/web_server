@@ -11,13 +11,6 @@ import FollowsRoutes from "./follows/routes";
 import CommunityBooksRoutes from "./communityBooks/routes";
 import mongoose from "mongoose";
 
-try {
-  const response = await fetch("https://api.ipify.org");
-  console.log("Render outbound IP:", await response.text());
-} catch (error) {
-  console.error("IP test failed:", error);
-}
-
 const CONNECTION_STRING =
   process.env.DATABASE_CONNECTION_STRING ||
   "mongodb://127.0.0.1:27017/bookshelf";
