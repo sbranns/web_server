@@ -1,0 +1,202 @@
+[
+  {
+    "_id": "2",
+    "userId": "4",
+    "bookType": "open-library",
+    "bookKey": "/works/OL45883W",
+    "bookTitle": "Fantastic Mr Fox",
+    "bookCoverId": 6498519,
+    "bookAuthor": "Roald Dahl",
+    "dateAdded": "2026-11-16"
+  },
+  {
+    "_id": "3",
+    "userId": "2",
+    "bookType": "open-library",
+    "bookKey": "/works/OL1794313W",
+    "bookTitle": "Select sermons ..",
+    "bookCoverId": null,
+    "bookAuthor": "Jeremy Taylor",
+    "dateAdded": "2026-11-17"
+  },
+  {
+    "_id": "4",
+    "userId": "1",
+    "bookType": "open-library",
+    "bookKey": "/works/OL82563W",
+    "bookTitle": "Harry Potter and the Philosopher's Stone",
+    "bookCoverId": 15155833,
+    "bookAuthor": "J. K. Rowling",
+    "dateAdded": "2026-11-18"
+  },
+  {
+    "_id": "5",
+    "userId": "1",
+    "bookType": "open-library",
+    "bookKey": "/works/OL102749W",
+    "bookTitle": "Moby Dick",
+    "bookCoverId": 10544254,
+    "bookAuthor": "Herman Melville",
+    "dateAdded": "2026-11-19"
+  },
+  {
+    "_id": "6",
+    "userId": "1",
+    "bookType": "open-library",
+    "bookKey": "/works/OL15456W",
+    "bookTitle": "A parish journey, 1856-2006",
+    "bookCoverId": null,
+    "bookAuthor": "David R. Contosta",
+    "dateAdded": "2026-11-20"
+  },
+  {
+    "_id": "7",
+    "userId": "2",
+    "bookType": "open-library",
+    "bookKey": "/works/OL27448W",
+    "bookTitle": "The Lord of the Rings",
+    "bookCoverId": 14625765,
+    "bookAuthor": "J.R.R. Tolkien",
+    "dateAdded": "2026-11-21"
+  },
+  {
+    "_id": "8",
+    "userId": "2",
+    "bookType": "open-library",
+    "bookKey": "/works/OL262758W",
+    "bookTitle": "The Hobbit",
+    "bookCoverId": 14627509,
+    "bookAuthor": "J.R.R. Tolkien",
+    "dateAdded": "2026-11-22"
+  },
+  {
+    "_id": "9",
+    "userId": "3",
+    "bookType": "open-library",
+    "bookKey": "/works/OL82563W",
+    "bookTitle": "Harry Potter and the Philosopher's Stone",
+    "bookCoverId": 15155833,
+    "bookAuthor": "J. K. Rowling",
+    "dateAdded": "2026-11-23"
+  },
+  {
+    "_id": "10",
+    "userId": "3",
+    "bookType": "open-library",
+    "bookKey": "/works/OL102749W",
+    "bookTitle": "Moby Dick",
+    "bookCoverId": 10544254,
+    "bookAuthor": "Herman Melville",
+    "dateAdded": "2026-11-24"
+  },
+  {
+    "_id": "11",
+    "userId": "3",
+    "bookType": "open-library",
+    "bookKey": "/works/OL15456W",
+    "bookTitle": "A parish journey, 1856-2006",
+    "bookCoverId": null,
+    "bookAuthor": "David R. Contosta",
+    "dateAdded": "2026-11-25"
+  },
+  {
+    "_id": "12",
+    "userId": "4",
+    "bookType": "open-library",
+    "bookKey": "/works/OL82563W",
+    "bookTitle": "Harry Potter and the Philosopher's Stone",
+    "bookCoverId": 15155833,
+    "bookAuthor": "J. K. Rowling",
+    "dateAdded": "2026-11-26"
+  },
+  {
+    "_id": "13",
+    "userId": "4",
+    "bookType": "open-library",
+    "bookKey": "/works/OL102749W",
+    "bookTitle": "Moby Dick",
+    "bookCoverId": 10544254,
+    "bookAuthor": "Herman Melville",
+    "dateAdded": "2026-11-27"
+  },
+  {
+    "_id": "14",
+    "userId": "4",
+    "bookType": "open-library",
+    "bookKey": "/works/OL15456W",
+    "bookTitle": "A parish journey, 1856-2006",
+    "bookCoverId": null,
+    "bookAuthor": "David R. Contosta",
+    "dateAdded": "2026-11-28"
+  },
+  {
+    "_id": "15",
+    "userId": "4",
+    "bookType": "open-library",
+    "bookKey": "/works/OL27448W",
+    "bookTitle": "The Lord of the Rings",
+    "bookCoverId": 14625765,
+    "bookAuthor": "J.R.R. Tolkien",
+    "dateAdded": "2026-11-29"
+  },
+  {
+    "_id": "16",
+    "userId": "4",
+    "bookType": "open-library",
+    "bookKey": "/works/OL262758W",
+    "bookTitle": "The Hobbit",
+    "bookCoverId": 14627509,
+    "bookAuthor": "J.R.R. Tolkien",
+    "dateAdded": "2026-11-30"
+  },
+  {
+    "_id": "17",
+    "userId": "4",
+    "bookType": "open-library",
+    "bookKey": "/works/OL1794313W",
+    "bookTitle": "Select sermons ..",
+    "bookCoverId": null,
+    "bookAuthor": "Jeremy Taylor",
+    "dateAdded": "2026-11-30"
+  },
+  {
+    "_id": "18",
+    "userId": "4",
+    "bookType": "open-library",
+    "bookKey": "/works/OL468431W",
+    "bookTitle": "The Great Gatsby",
+    "bookCoverId": 10590366,
+    "bookAuthor": "F. Scott Fitzgerald",
+    "dateAdded": "2026-11-30"
+  },
+  {
+    "_id": "19",
+    "userId": "4",
+    "bookType": "open-library",
+    "bookKey": "/works/OL362427W",
+    "bookTitle": "Romeo and Juliet",
+    "bookCoverId": 8257991,
+    "bookAuthor": "William Shakespeare",
+    "dateAdded": "2026-11-30"
+  },
+  {
+    "_id": "20",
+    "userId": "4",
+    "bookType": "open-library",
+    "bookKey": "/works/OL153588W",
+    "bookTitle": "Bury me in my boots",
+    "bookCoverId": 2399071,
+    "bookAuthor": "Sally Trench",
+    "dateAdded": "2026-11-30"
+  },
+  {
+    "_id": "21",
+    "userId": "4",
+    "bookType": "open-library",
+    "bookKey": "/works/OL18313W",
+    "bookTitle": "The New Testament and Other Early Christian Writings",
+    "bookCoverId": 123660,
+    "bookAuthor": "Bart D. Ehrman",
+    "dateAdded": "2026-11-30"
+  }
+]

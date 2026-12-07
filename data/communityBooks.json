@@ -1,0 +1,11 @@
+[
+  {
+    "_id": "community-book-1",
+    "authorId": "5",
+    "title": "The Hollow Winter",
+    "description": "In a remote mountain town, winter seems to last forever. When a series of strange disappearances begins, a young archivist discovers that the town's history contains secrets nobody wants uncovered. As the snow deepens, the line between folklore and reality begins to disappear.",
+    "genre": "Horror",
+    "coverImage": "https://images.unsplash.com/photo-1511497584788-876760111969?w=600",
+    "datePublished": "2026-12-01"
+  }
+]

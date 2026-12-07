@@ -1,0 +1,62 @@
+[
+  {
+    "_id": "1",
+    "followerId": "1",
+    "followingId": "2",
+    "dateFollowed": "2026-11-12"
+  },
+  {
+    "_id": "2",
+    "followerId": "1",
+    "followingId": "3",
+    "dateFollowed": "2026-11-15"
+  },
+  {
+    "_id": "3",
+    "followerId": "1",
+    "followingId": "4",
+    "dateFollowed": "2026-11-20"
+  },
+  {
+    "_id": "4",
+    "followerId": "2",
+    "followingId": "1",
+    "dateFollowed": "2026-11-13"
+  },
+  {
+    "_id": "5",
+    "followerId": "2",
+    "followingId": "3",
+    "dateFollowed": "2026-11-18"
+  },
+  {
+    "_id": "6",
+    "followerId": "3",
+    "followingId": "1",
+    "dateFollowed": "2026-11-16"
+  },
+  {
+    "_id": "7",
+    "followerId": "3",
+    "followingId": "4",
+    "dateFollowed": "2026-11-22"
+  },
+  {
+    "_id": "8",
+    "followerId": "4",
+    "followingId": "1",
+    "dateFollowed": "2026-11-14"
+  },
+  {
+    "_id": "9",
+    "followerId": "4",
+    "followingId": "2",
+    "dateFollowed": "2026-11-25"
+  },
+  {
+    "_id": "10",
+    "followerId": "4",
+    "followingId": "3",
+    "dateFollowed": "2026-11-28"
+  }
+]
