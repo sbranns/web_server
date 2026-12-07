@@ -12,9 +12,17 @@ import CommunityBooksRoutes from "./communityBooks/routes";
 import mongoose from "mongoose";
 
 try {
-  const response = await fetch("https://openlibrary.org/search.json?q=fiction&limit=1");
+  const response = await fetch("https://example.com");
+  console.log("Example.com test:", response.status);
+} catch (error) {
+  console.error("Example.com test failed:", error);
+}
 
-  console.log("Open Library test status:", response.status);
+try {
+  const response = await fetch(
+    "https://openlibrary.org/search.json?q=fiction&limit=1",
+  );
+  console.log("Open Library test:", response.status);
 } catch (error) {
   console.error("Open Library test failed:", error);
 }
