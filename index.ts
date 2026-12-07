@@ -12,19 +12,10 @@ import CommunityBooksRoutes from "./communityBooks/routes";
 import mongoose from "mongoose";
 
 try {
-  const response = await fetch("https://example.com");
-  console.log("Example.com test:", response.status);
+  const response = await fetch("https://api.ipify.org");
+  console.log("Render outbound IP:", await response.text());
 } catch (error) {
-  console.error("Example.com test failed:", error);
-}
-
-try {
-  const response = await fetch(
-    "https://openlibrary.org/search.json?q=fiction&limit=1",
-  );
-  console.log("Open Library test:", response.status);
-} catch (error) {
-  console.error("Open Library test failed:", error);
+  console.error("IP test failed:", error);
 }
 
 const CONNECTION_STRING =
